@@ -25,7 +25,7 @@ Pull request ──► GitHub Actions gates ──► AI reviewers ──► You
 You need:
 
 1. **A GitHub account.** Sign in at github.com.
-2. **A free Google AI Studio API key.** Go to **aistudio.google.com**, sign in with a Google account, choose **Get API key**, then **Create API key**. Copy it somewhere temporary. *[Screenshot: AI Studio "Create API key" button]*
+2. **A free Google AI Studio API key.** Go to **aistudio.google.com**, sign in with a Google account, choose **Get API key**, then **Create API key**. Copy it somewhere temporary.
 3. **A modern browser.** You will not install anything.
 
 > **Keep your API key private.** You will paste it into one place only: your repository's **Secrets** page. Never put it in a file, a commit, or a pull request comment.
@@ -37,7 +37,7 @@ You need:
 ## Step 1: Fork the repository and switch on the checks (3 min)
 
 1. Open the lab repository your instructor shared and click **Fork**.
-2. **Untick "Copy the `main` branch only".** You need the `lab-feature` branch too. Click **Create fork**. *[Screenshot: fork dialog with the checkbox unticked]*
+2. **Untick "Copy the `main` branch only".** You need the `lab-feature` branch too. Click **Create fork**.
 3. In **your fork**, open the **Actions** tab and click **I understand my workflows, go ahead and enable them**. Forks start with workflows switched off.
 4. Go to **Settings → Code security** (or **Advanced Security**). Under **CodeQL analysis**, choose **Set up → Default**, then **Enable CodeQL**.
 
@@ -48,7 +48,7 @@ You need:
 ## Step 2: Install CodeRabbit on your fork (2 min)
 
 1. Go to **coderabbit.ai** and choose **Sign in with GitHub**.
-2. When asked which repositories to allow, choose **Only select repositories** and pick **your fork**. *[Screenshot: repository selection]*
+2. When asked which repositories to allow, choose **Only select repositories** and pick **your fork**.
 3. Approve the permissions.
 
 > **Signing up starts a 14-day free trial** of CodeRabbit. That covers this lab with time to spare. After the trial, CodeRabbit stays free on public repositories like your fork.
@@ -87,7 +87,7 @@ Now create the workflow. Press the **`.`** key on your fork's main page to open 
 ## Step 4: Open the pull request (3 min)
 
 1. Go to **Pull requests → New pull request**.
-2. Make sure **base repository is your fork** and base is `main`. Compare: `lab-feature`. *[Screenshot: base/compare selectors pointing at your own fork]*
+2. Make sure **base repository is your fork** and base is `main`. Compare: `lab-feature`.
 3. Click **Create pull request**. Use any title.
 
 > If the base says the original repository instead of your fork, change it. Pull requests to the original repo won't get your secret, so the Gemini review will fail.
